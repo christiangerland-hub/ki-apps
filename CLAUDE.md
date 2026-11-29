@@ -14,6 +14,7 @@ In 12 Monaten 1.000 € Umsatz pro Woche mit kleinen, von Claude gebauten iPhone
 ## Projektregeln
 - Kein inhaltlicher Bezug zu ARRI, Film oder Kamera. Grund: Wettbewerbsverbot (§ 60 HGB) und Rechte am Code (§ 69b UrhG)
 - Apps laufen lokal: keine Konten, kein Server, keine Analytics-SDKs. Grund: wenig Haftung beim Einstellen, kaum DSGVO-Pflichten
+- Vor jedem Lastenheft: Benchmark (wichtigste Funktionen, Preise der Konkurrenz) und Prüfung, ob Apple die Kernfunktion schon gratis in iOS mitliefert
 - Keine Apps mit steuerlichen oder rechtlichen Folgen, keine Gesundheitsdaten, keine Kinder-Apps
 - Jede Arbeit wird ins Repo gepusht, weil die Claude-Arbeitsumgebung nicht dauerhaft ist
 - Arbeitsweise aus dem Leitfaden: nummerierte Schritte mit genauen Menü- und Feldnamen; Dateiarbeit erledigt Claude selbst; nach jeder Unterbrechung offene Schritte komplett neu auflisten; Rückfragen kurz und mit Empfehlung
@@ -29,6 +30,7 @@ In 12 Monaten 1.000 € Umsatz pro Woche mit kleinen, von Claude gebauten iPhone
 | 19.11.2026 | SwiftUI, iOS 17+, keine externen Abhängigkeiten, StoreKit 2 | Im Projekt „Rechenfreunde“ bewährt, Mac und iPhone vorhanden (`docs/leitfaden-ios-app-store.md`) |
 | 19.11.2026 | Vor dem Start Zustimmung bzw. Anzeige bei ARRI | Arbeitsvertrag enthält Nebentätigkeitsklausel |
 | 19.11.2026 | Plan C hat Vorrang; Idee 8 (OEM-Plattform) ruht bis zur Zustimmung von ARRI, dann nur Bedarfsgespräche ohne Code | Eine Idee zur Zeit; Idee 8 liegt nah an der ARRI-Arbeit und hat höhere Haftung |
+| 29.11.2026 | App 1 (Diktiergerät mit Protokollausgabe) beendet | Apple liefert deutsche Transkription auf dem Gerät gratis mit (`docs/app1-protokoll/benchmark.md`) |
 
 ## Ablage
 - `docs/businessplan-c-apps.md`: freigegebener Businessplan

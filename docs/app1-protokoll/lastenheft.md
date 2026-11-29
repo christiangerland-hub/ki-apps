@@ -1,5 +1,7 @@
 # Lastenheft: App 1 „Diktiergerät mit Protokollausgabe“ (Arbeitstitel)
 
+> **Beendet am 29.11.2026.** Begründung: `docs/app1-protokoll/benchmark.md`. Inhalt bleibt zur Wiederverwendung erhalten.
+
 | | |
 |---|---|
 | Stand | 19.11.2026, Version 0.1 (Entwurf) |

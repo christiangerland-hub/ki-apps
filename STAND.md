@@ -1,13 +1,14 @@
 # STAND
 
-Zuletzt aktualisiert: 19.11.2026
+Zuletzt aktualisiert: 29.11.2026
 
 ## Was es gibt
 - Businessplan C (freigegeben): `docs/businessplan-c-apps.md`, lebende Fassung im [Claude Doc](https://claude.ai/artifact/6CxTDcxTqZ2UaHCa87SMAY)
 - Leitfaden aus „Rechenfreunde“: `docs/leitfaden-ios-app-store.md`
 - Entwurf Nebentätigkeitsanzeige: `docs/nebentaetigkeit/anzeige-entwurf.md`
 - Nischenrecherche App 1: `docs/recherche/nischen-app-1.md` (Empfehlung: Offline-Protokoll-App)
-- App 1: `docs/app1-protokoll/lastenheft.md` (Diktiergerät mit Protokollausgabe, zur Freigabe), `spezifikation.md` (Preisrechnung), Code-Anfang unter `apps/Protokoll/` (unvollständig, nie kompiliert)
+- App 1 (Diktiergerät mit Protokollausgabe): **beendet am 29.11.2026**, Begründung `docs/app1-protokoll/benchmark.md`. Lastenheft, Spezifikation und Code-Anfang (`apps/Protokoll/`) bleiben erhalten.
+- Kandidaten für die nächste App: `docs/recherche/kandidaten-naechste-app.md`
 - Ideenliste mit Bewertungsfilter und Idee 8: `docs/ideen/uebergabe-app-und-geschaeftsideen.md`, Begleitdokument im [Claude Doc „App- und Geschäftsideen“](https://claude.ai/artifact/D4C315Tm8VynTba1EqnPoa)
 
 ## Fokus (entschieden 19.11.2026)
@@ -29,13 +30,14 @@ Laut `docs/ideen/uebergabe-app-und-geschaeftsideen.md` hat Christian am 17.11.20
 
 ## Stand bei Apple
 - Noch keine App für dieses Projekt angelegt.
+- Testgerät: iPhone 15 Pro oder neuer mit iOS 26+ (Angabe von Christian, 19.11.2026).
 - Entwicklerkonto: dasselbe wie bei „Rechenfreunde“, als Händler mit Christians Privatadresse (19.11.2026). Die Jahresgebühr ist damit schon bezahlt.
 - Hinweis: Apple zeigt die Händlerdaten (Adresse, Telefon, E-Mail) in der EU auf jeder Produktseite an, nach Art. 30/31 DSA. Wer die Privatadresse nicht zeigen will, kann vor App 1 auf eine ladungsfähige Geschäftsadresse wechseln. Entscheidung offen, nicht dringend.
 
 ## Nächste Schritte
-1. **Christian:** Lastenheft prüfen und freigeben (oder Änderungen nennen).
-2. **Christian:** auf dem iPhone die iOS-Version und das Modell nennen (für die deutsche Spracherkennung auf dem Gerät).
-3. **Claude:** nach der Freigabe Pflichtenheft und Xcode-Projekt (SwiftUI, Tests).
+1. **Claude:** Kandidaten für die nächste App mit Benchmark und Pricing (`docs/recherche/kandidaten-naechste-app.md`).
+2. **Christian:** einen Kandidaten wählen.
+3. **Claude:** danach Lastenheft für den gewählten Kandidaten.
 
 ## Zurückgestellt
 - Steuerberater (19.11.2026): erst bauen, dann klären.
@@ -43,7 +45,9 @@ Laut `docs/ideen/uebergabe-app-und-geschaeftsideen.md` hat Christian am 17.11.20
 
 ## Offene Punkte
 - Gewerbe: Erst nach der Zustimmung von ARRI anmelden.
-- Website: Kann die vorhandene Hosting-Lösung (Hostinger) mitgenutzt werden?
+- Website: Das Webhosting bei Hostinger (Webspace für Impressum, Datenschutz, Support) endet am 21.02.2027 ohne Verlängerung. Apple verlangt Support- und Datenschutz-URL dauerhaft, deshalb vor der ersten Einreichung klären.
+- E-Mail für alle Apps: `support@gerland-solutions.com` (App Store Connect, Support-Button, DSA), `kontakt@gerland-solutions.com` (Impressum, Website).
+- Name der ersten App: Christian hat am 19.11.2026 „Rechenfreunde“ bestätigt, der Skill „App-Entwicklung E-Mail“ nennt „Lernfreunde“. Bitte klären.
 
 ## Nützliche Befehle
 Siehe `docs/leitfaden-ios-app-store.md`, Abschnitt „Befehle“.

@@ -1,5 +1,7 @@
 # App 1: Offline-Protokoll (Arbeitstitel „Protokoll“)
 
+> **Beendet am 29.11.2026.** Begründung: `docs/app1-protokoll/benchmark.md`. Inhalt bleibt zur Wiederverwendung erhalten.
+
 Stand: 19.11.2026 · Status: **teilweise ersetzt durch `lastenheft.md`** (Positionierung als Diktiergerät, Umfang 1.0). Preisrechnung, Datenmodell und Export gelten weiter.
 
 ## Ziel
