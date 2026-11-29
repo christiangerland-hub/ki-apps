@@ -69,7 +69,7 @@ Die Spalte „Spaß“ ist von Claude geschätzt und muss von Christian noch kor
 - Mögliche Nische: Zahnarztpraxen (Zugang über Christians Frau).
 - Wettbewerb: DICIS (https://www.innolytics.de/qualitaetsmanagement-software/), IMScollect (https://imscollect.de/iso-9001), roXtra, orgavision; Preisdruck durch ChatGPT.
 
-### Idee 5: Sauerteig-Playbook für Einsteiger
+### Idee 5: Sauerteig-Playbook für Einsteiger (gewählt am 29.11.2026, siehe `apps/Sauerteig/`)
 - Kern: ein fester Lernweg statt vieler Meinungen (Anstellgut, Teigführung, Kneten, Falten, Formen), kurze Videos, Fehlerdiagnose per Foto.
 - Stärken: Christians Leidenschaft und Expertise; Freunde als erste Testnutzer über TestFlight; ideales Lernprojekt.
 - Markt: zersplittert, kein Platzhirsch (BackPlaner, BreadMe, Sourdough Forge, Loaflo, Rise, proofit u. a.). Beschwerde zu Sourdough Forge: verwirrend, ohne Bezahlen kaum Mehrwert – stützt den Lernweg-Ansatz. Eher Herzensprojekt als großes Geschäft.

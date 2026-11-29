@@ -31,6 +31,7 @@ In 12 Monaten 1.000 € Umsatz pro Woche mit kleinen, von Claude gebauten iPhone
 | 19.11.2026 | Vor dem Start Zustimmung bzw. Anzeige bei ARRI | Arbeitsvertrag enthält Nebentätigkeitsklausel |
 | 19.11.2026 | Plan C hat Vorrang; Idee 8 (OEM-Plattform) ruht bis zur Zustimmung von ARRI, dann nur Bedarfsgespräche ohne Code | Eine Idee zur Zeit; Idee 8 liegt nah an der ARRI-Arbeit und hat höhere Haftung |
 | 29.11.2026 | App 1 (Diktiergerät mit Protokollausgabe) beendet | Apple liefert deutsche Transkription auf dem Gerät gratis mit (`docs/app1-protokoll/benchmark.md`) |
+| 29.11.2026 | Sauerteig-Playbook wird neue App 1, Stil „Linolschnitt“, MVP vor Videoproduktion, Preis-Empfehlung 14,99 € einmalig | Marktrecherche (`reports/`), Look & Feel (`docs/app-sauerteig/look-and-feel.md`) |
 
 ## Ablage
 - `docs/businessplan-c-apps.md`: freigegebener Businessplan

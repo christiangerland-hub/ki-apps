@@ -1,6 +1,6 @@
 # Kandidaten für die nächste App: Benchmark und Pricing
 
-Stand: 29.11.2026 · Status: zur Entscheidung durch Christian
+Stand: 29.11.2026 · Status: entschieden, Sauerteig-Playbook gewählt. Preisvorschlag 6,99 € ist durch 14,99 € ersetzt (siehe `reports/Sauerteig Playbook Marktrecherche.md`).
 
 **Empfehlung: Sauerteig-Playbook.** Es ist der einzige Kandidat, bei dem Christian einen echten Vorsprung hat (Expertise, Leidenschaft, Testnutzer im Freundeskreis), und das Feld hat keinen Platzhirsch. Die Zahlungsbereitschaft ist bei allen drei Kandidaten niedrig. Keiner der drei bringt allein 1.000 €/Woche (Rechnung unten). Der Wert liegt im ersten Umsatz, im Lernen und im Aufbau des Portfolios.
 

@@ -9,6 +9,7 @@ Zuletzt aktualisiert: 29.11.2026
 - Nischenrecherche App 1: `docs/recherche/nischen-app-1.md` (Empfehlung: Offline-Protokoll-App)
 - App 1 (Diktiergerät mit Protokollausgabe): **beendet am 29.11.2026**, Begründung `docs/app1-protokoll/benchmark.md`. Lastenheft, Spezifikation und Code-Anfang (`apps/Protokoll/`) bleiben erhalten.
 - Kandidaten für die nächste App: `docs/recherche/kandidaten-naechste-app.md`
+- **Neue App 1: Sauerteig-Playbook.** Projektordner `apps/Sauerteig/`, Marktrecherche `reports/Sauerteig Playbook Marktrecherche.md`, Look & Feel „Linolschnitt“ `docs/app-sauerteig/look-and-feel.md` (für gut befunden 29.11.2026)
 - Ideenliste mit Bewertungsfilter und Idee 8: `docs/ideen/uebergabe-app-und-geschaeftsideen.md`, Begleitdokument im [Claude Doc „App- und Geschäftsideen“](https://claude.ai/artifact/D4C315Tm8VynTba1EqnPoa)
 
 ## Fokus (entschieden 19.11.2026)
@@ -35,9 +36,10 @@ Laut `docs/ideen/uebergabe-app-und-geschaeftsideen.md` hat Christian am 17.11.20
 - Hinweis: Apple zeigt die Händlerdaten (Adresse, Telefon, E-Mail) in der EU auf jeder Produktseite an, nach Art. 30/31 DSA. Wer die Privatadresse nicht zeigen will, kann vor App 1 auf eine ladungsfähige Geschäftsadresse wechseln. Entscheidung offen, nicht dringend.
 
 ## Nächste Schritte
-1. **Claude:** Kandidaten für die nächste App mit Benchmark und Pricing (`docs/recherche/kandidaten-naechste-app.md`).
-2. **Christian:** einen Kandidaten wählen.
-3. **Claude:** danach Lastenheft für den gewählten Kandidaten.
+1. **Claude:** Lastenheft für das MVP Sauerteig-Playbook.
+2. **Christian:** Schreibtischprüfung Stufe 0 (Store-Einträge, Bewertungen, Google Trends, Visual-Intelligence-Test) und Markenprüfung des Namens.
+3. **Christian:** Repo lokal holen (`git clone` bzw. `git pull`).
+4. **Claude:** nach der Freigabe Pflichtenheft und Xcode-Projekt unter `apps/Sauerteig/`.
 
 ## Zurückgestellt
 - Steuerberater (19.11.2026): erst bauen, dann klären.

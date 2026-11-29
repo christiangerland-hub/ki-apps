@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Backplaner</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: {{bg}}; color: {{ink}}; font-family: -apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif; display: flex; flex-direction: column; overflow: hidden;">
+
+<main style="flex: 1 1 0; padding: 60px 22px 12px; display: flex; flex-direction: column; gap: 14px;">
+<h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 800; font-size: 32px; line-height: 1.1;">Wann soll dein Brot fertig sein?</h1>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;">
+<button type="button" style="min-height: 64px; border-radius: 16px; border: 2px solid {{ink}}; background: {{ink}}; color: {{bg}}; font-family: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;"><span style="font-size: 12px;">Fertig</span><strong style="font-size: 16px;">Sa 10:00</strong></button>
+<button type="button" style="min-height: 64px; border-radius: 16px; border: 1.5px solid {{line}}; background: transparent; color: {{ink}}; font-family: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;"><span style="font-size: 12px; color: {{sub}};">Küche</span><strong style="font-size: 16px;">21 °C</strong></button>
+<button type="button" style="min-height: 64px; border-radius: 16px; border: 1.5px solid {{line}}; background: transparent; color: {{ink}}; font-family: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;"><span style="font-size: 12px; color: {{sub}};">Nachtruhe</span><strong style="font-size: 16px;">22–7 Uhr</strong></button>
+</div>
+
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column;">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="8">
+<li style="display: flex; gap: 12px; align-items: stretch;">
+<span style="width: 66px; padding-top: 10px; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; color: {{s.timeColor}};">{{s.time}}</span>
+<span style="width: 18px; display: flex; flex-direction: column; align-items: center;">
+<span style="width: 2px; height: 14px; background: {{line}};"></span>
+<span style="width: 14px; height: 14px; border-radius: 50%; background: {{s.dot}}; border: 2px solid {{s.dotRing}}; box-sizing: border-box;"></span>
+<span style="width: 2px; flex: 1 1 0; background: {{line}};"></span>
+</span>
+<span style="flex: 1 1 0; padding: 8px 0 10px; display: flex; flex-direction: column; gap: 1px;">
+<strong style="font-size: 16px;">{{s.title}}</strong>
+<span style="font-size: 13px; color: {{sub}};">{{s.note}}</span>
+</span>
+</li>
+</sc-for>
+</ol>
+
+<div style="display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 16px; background: {{card}};">
+<svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" fill="{{ink}}"></path></svg>
+<span style="font-size: 14px; line-height: 1.4;">Kein Schritt zwischen 22 und 7 Uhr. Bei 21 °C reift der Teig im Kühlschrank über Nacht.</span>
+</div>
+</main>
+
+<nav aria-label="Hauptnavigation" style="height: 84px; box-sizing: border-box; padding: 8px 12px 24px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid {{line}}; background: {{bg}};">
+<a href="Heute.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; color: {{sub}};"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"></path></svg>Heute</a>
+<a href="Starter.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; color: {{sub}};"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="3" rx="1" fill="none" stroke="currentColor" stroke-width="2"></rect><rect x="5" y="7" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"></rect></svg>Starter</a>
+<a href="Planer.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; font-weight: 600; color: {{accentText}};"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16c0-5 4-8 8-8s8 3 8 8c0 2-3 2-8 2s-8 0-8-2Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg>Backen</a>
+<a href="Lernen.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; color: {{sub}};"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4ZM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path></svg>Lernen</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dunkel":{"editor":"boolean","default":false},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+const d = this.props.dunkel ?? false;
+const t = d ? {
+bg: '#141A2E', ink: '#EDE7DA', sub: '#A9B2D6', card: '#1E2640', line: '#2E3858',
+accent: '#F08A6C', accentText: '#F08A6C', btn: '#F08A6C', btnText: '#141A2E'
+} : {
+bg: '#FAF7F0', ink: '#2B3A67', sub: '#5B6488', card: '#F3E3B6', line: '#E3DCCB',
+accent: '#D9583B', accentText: '#B4442B', btn: '#B4442B', btnText: '#FFFFFF'
+};
+const raw = [
+['Fr 09:00', 'Starter füttern', 'Höhepunkt gegen 14 Uhr', 'done'],
+['Fr 14:00', 'Teig mischen', '500 g Mehl · 350 g Wasser · 100 g Starter', 'now'],
+['Fr 14:30', 'Dehnen und Falten', '4 Runden, alle 30 Minuten', ''],
+['Fr 18:30', 'Formen', 'Ins Gärkörbchen', ''],
+['Fr 19:00', 'Über Nacht kühl', 'Kühlschrank, 5 °C', 'night'],
+['Sa 08:15', 'Ofen vorheizen', '250 °C mit Topf', ''],
+['Sa 09:00', 'Backen', '20 Min. mit Deckel, 25 ohne', ''],
+['Sa 10:00', 'Fertig', 'Auskühlen lassen, anschneiden ab 11 Uhr', '']
+];
+const steps = raw.map(([time, title, note, kind]) => ({
+time, title, note,
+timeColor: kind === 'now' ? t.accentText : t.ink,
+dot: kind === 'done' ? '#E9C46A' : (kind === 'night' ? t.ink : (kind === 'now' ? t.accent : t.bg)),
+dotRing: kind === 'done' ? '#E9C46A' : (kind === 'now' ? t.accent : t.ink)
+}));
+return { ...t, steps };
+}
+}
+</script>
+</body>
+</html>
